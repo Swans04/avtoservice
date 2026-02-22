@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - Автосервис Профи</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .service-detail:hover { transform: translateY(-5px); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center space-x-2">
+                        <i data-lucide="wrench" class="h-8 w-8 text-blue-800"></i>
+                        <span class="text-2xl font-bold text-blue-800">АВТОПРОФИ</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-800 font-medium transition">Главная</a>
+                    <a href="services.html" class="text-blue-800 font-semibold border-b-2 border-blue-800">Услуги</a>
+                    <a href="prices.html" class="text-gray-600 hover:text-blue-800 font-medium transition">Цены</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-800 font-medium transition">О нас</a>
+                    <a href="contacts.html" class="text-gray-600 hover:text-blue-800 font-medium transition">Контакты</a>
+                    <a href="booking.html" class="bg-amber-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-amber-600 transition shadow-md">Онлайн запись</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button onclick="toggleMobileMenu()" class="text-gray-600 hover:text-blue-800">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-md">Главная</a>
+                <a href="services.html" class="block px-3 py-2 text-blue-800 font-semibold bg-blue-50 rounded-md">Услуги</a>
+                <a href="prices.html" class="block px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-md">Цены</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-md">О нас</a>
+                <a href="contacts.html" class="block px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-md">Контакты</a>
+                <a href="booking.html" class="block px-3 py-2 text-amber-500 font-semibold">Онлайн запись</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="bg-blue-800 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4">Наши услуги</h1>
+            <p class="text-xl text-blue-100">Полный спектр услуг по обслуживанию и ремонту автомобилей</p>
+        </div>
+    </div>
+
+    <!-- Services Grid -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-detail bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="http://static.photos/technology/640x360/10" alt="Диагностика" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="search" class="h-6 w-6 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Компьютерная диагностика</h3>
+                        <p class="text-gray-600 mb-4">Полная проверка всех электронных систем автомобиля. Выявление ошибок, сброс сервисных интервалов, адаптация компонентов.</p>
+                        <ul class="text-sm text-gray-500 space-y-1 mb-4">
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Компьютерный анализ</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Диагностика двигателя</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Проверка подвески</li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-800">от 1 500 ₽</span>
+                            <a href="booking.html" class="bg-amber-500 text-white px-4 py-2 rounded-lg hover:bg-amber-600 transition">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-detail bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="http://static.photos/automotive/640x360/11" alt="ТО" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="droplet" class="h-6 w-6 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Техническое обслуживание</h3>
+                        <p class="text-gray-600 mb-4">Регулярное ТО с заменой масла, фильтров, свечей. Проверка всех систем, уровней жидкостей, тормозных колодок.</p>
+                        <ul class="text-sm text-gray-500 space-y-1 mb-4">
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Замена масла и фильтров</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Проверка тормозов</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Замена свечей</li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-800">от 3 000 ₽</span>
+                            <a href="booking.html" class="bg-amber-500 text-white px-4 py-2 rounded-lg hover:bg-amber-600 transition">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-detail bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="http://static.photos/industry/640x360/12" alt="Двигатель" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="cog" class="h-6 w-6 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Ремонт двигателя</h3>
+                        <p class="text-gray-600 mb-4">Капитальный и текущий ремонт двигателей. Замена цепей, ремней, прокладок, клапанов. Чистка инжектора.</p>
+                        <ul class="text-sm text-gray-500 space-y-1 mb-4">
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Капитальный ремонт</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Замена ГРМ</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Чистка форсунок</li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-800">от 8 000 ₽</span>
+                            <a href="booking.html" class="bg-amber-500 text-white px-4 py-2 rounded-lg hover:bg-amber-600 transition">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-detail bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="http://static.photos/automotive/640x360/13" alt="Подвеска" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="disc" class="h-6 w-6 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Сход-развал 3D</h3>
+                        <p class="text-gray-600 mb-4">Регулировка углов установки колёс на современном 3D-стенде Hunter. Проверка и замена рулевых тяг, наконечников.</p>
+                        <ul class="text-sm text-gray-500 space-y-1 mb-4">
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>3D-развал-схождение</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Регулировка развала</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Проверка подвески</li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-800">от 2 500 ₽</span>
+                            <a href="booking.html" class="bg-amber-500 text-white px-4 py-2 rounded-lg hover:bg-amber-600 transition">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-detail bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="http://static.photos/automotive/640x360/14" alt="Тормоза" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="circle-dot" class="h-6 w-6 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Тормозная система</h3>
+                        <p class="text-gray-600 mb-4">Замена тормозных колодок, дисков, барабанов. Прокачка тормозов, замена тормозной жидкости, ремонт суппортов.</p>
+                        <ul class="text-sm text-gray-500 space-y-1 mb-4">
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Замена колодок</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Прокачка тормозов</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Замена дисков</li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-800">от 1 800 ₽</span>
+                            <a href="booking.html" class="bg-amber-500 text-white px-4 py-2 rounded-lg hover:bg-amber-600 transition">Записаться</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-detail bg-white rounded-xl shadow-md overflow-hidden transition duration-300">
+                    <img src="http://static.photos/automotive/640x360/15" alt="Кузов" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="hammer" class="h-6 w-6 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Кузовной ремонт</h3>
+                        <p class="text-gray-600 mb-4">Покраска, рихтовка, удаление вмятин без покраски. Полировка кузова, нанесение защитных покрытий.</p>
+                        <ul class="text-sm text-gray-500 space-y-1 mb-4">
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Локальная покраска</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Удаление вмятин</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-amber-500 mr-2"></i>Полировка</li>
+                        </ul>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-800">от 3 500 ₽</span>
+                            <a

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цены - Автосервис Профи</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .price-row:hover { background-color: #f9fafb; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center space-x-2">
+                        <i data-lucide="wrench" class="h-8 w-8 text-blue-800"></i>
+                        <span class="text-2xl font-bold text-blue-800">АВТОПРОФИ</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-800 font-medium transition">Главная</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-800 font-medium transition">Услуги</a>
+                    <a href="prices.html" class="text-blue-800 font-semibold border-b-2 border-blue-800">Цены</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-800 font-medium transition">О нас</a>
+                    <a href="contacts.html" class="text-gray-600 hover:text-blue-800 font-medium transition">Контакты</a>
+                    <a href="booking.html" class="bg-amber-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-amber-600 transition shadow-md">Онлайн запись</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button onclick="toggleMobileMenu()" class="text-gray-600 hover:text-blue-800">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-md">Главная</a>
+                <a href="services.html" class="block px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-md">Услуги</a>
+                <a href="prices.html" class="block px-3 py-2 text-blue-800 font-semibold bg-blue-50 rounded-md">Цены</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-md">О нас</a>
+                <a href="contacts.html" class="block px-3 py-2 text-gray-600 hover:bg-gray-50 rounded-md">Контакты</a>
+                <a href="booking.html" class="block px-3 py-2 text-amber-500 font-semibold">Онлайн запись</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="bg-blue-800 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4">Прайс-лист</h1>
+            <p class="text-xl text-blue-100">Актуальные цены на все виды работ</p>
+        </div>
+    </div>
+
+    <!-- Prices Content -->
+    <section class="py-16">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Diagnosis -->
+            <div class="bg-white rounded-xl shadow-md mb-8 overflow-hidden">
+                <div class="bg-gray-50 px-6 py-4 border-b border-gray-200">
+                    <h2 class="text-2xl font-bold text-blue-800 flex items-center">
+                        <i data-lucide="search" class="h-6 w-6 mr-3 text-amber-500"></i>
+                        Диагностика
+                    </h2>
+                </div>
+                <div class="divide-y divide-gray-200">
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Компьютерная диагностика двигателя</span>
+                        <span class="font-bold text-blue-800 text-lg">1 500 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Диагностика ходовой части</span>
+                        <span class="font-bold text-blue-800 text-lg">800 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Диагностика тормозной системы</span>
+                        <span class="font-bold text-blue-800 text-lg">600 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Проверка уровня жидкостей</span>
+                        <span class="font-bold text-blue-800 text-lg">400 ₽</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Maintenance -->
+            <div class="bg-white rounded-xl shadow-md mb-8 overflow-hidden">
+                <div class="bg-gray-50 px-6 py-4 border-b border-gray-200">
+                    <h2 class="text-2xl font-bold text-blue-800 flex items-center">
+                        <i data-lucide="droplet" class="h-6 w-6 mr-3 text-amber-500"></i>
+                        Техническое обслуживание
+                    </h2>
+                </div>
+                <div class="divide-y divide-gray-200">
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена масла (работа, без учета материалов)</span>
+                        <span class="font-bold text-blue-800 text-lg">1 200 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена масляного фильтра</span>
+                        <span class="font-bold text-blue-800 text-lg">300 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена воздушного фильтра</span>
+                        <span class="font-bold text-blue-800 text-lg">500 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена свечей зажигания (4 шт)</span>
+                        <span class="font-bold text-blue-800 text-lg">1 500 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена тормозной жидкости</span>
+                        <span class="font-bold text-blue-800 text-lg">1 200 ₽</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Engine -->
+            <div class="bg-white rounded-xl shadow-md mb-8 overflow-hidden">
+                <div class="bg-gray-50 px-6 py-4 border-b border-gray-200">
+                    <h2 class="text-2xl font-bold text-blue-800 flex items-center">
+                        <i data-lucide="cog" class="h-6 w-6 mr-3 text-amber-500"></i>
+                        Ремонт двигателя
+                    </h2>
+                </div>
+                <div class="divide-y divide-gray-200">
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена ремня ГРМ</span>
+                        <span class="font-bold text-blue-800 text-lg">8 000 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена цепи ГРМ</span>
+                        <span class="font-bold text-blue-800 text-lg">12 000 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена прокладки ГБЦ</span>
+                        <span class="font-bold text-blue-800 text-lg">15 000 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Чистка инжектора (форсунок)</span>
+                        <span class="font-bold text-blue-800 text-lg">4 000 ₽</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suspension -->
+            <div class="bg-white rounded-xl shadow-md mb-8 overflow-hidden">
+                <div class="bg-gray-50 px-6 py-4 border-b border-gray-200">
+                    <h2 class="text-2xl font-bold text-blue-800 flex items-center">
+                        <i data-lucide="disc" class="h-6 w-6 mr-3 text-amber-500"></i>
+                        Подвеска и рулевое
+                    </h2>
+                </div>
+                <div class="divide-y divide-gray-200">
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Развал-схождение 3D</span>
+                        <span class="font-bold text-blue-800 text-lg">2 500 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена амортизатора (1 шт)</span>
+                        <span class="font-bold text-blue-800 text-lg">1 800 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена рулевого наконечника</span>
+                        <span class="font-bold text-blue-800 text-lg">1 200 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена сайлентблоков (1 ось)</span>
+                        <span class="font-bold text-blue-800 text-lg">3 500 ₽</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brakes -->
+            <div class="bg-white rounded-xl shadow-md mb-8 overflow-hidden">
+                <div class="bg-gray-50 px-6 py-4 border-b border-gray-200">
+                    <h2 class="text-2xl font-bold text-blue-800 flex items-center">
+                        <i data-lucide="circle-dot" class="h-6 w-6 mr-3 text-amber-500"></i>
+                        Тормозная система
+                    </h2>
+                </div>
+                <div class="divide-y divide-gray-200">
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена тормозных колодок (передние)</span>
+                        <span class="font-bold text-blue-800 text-lg">1 500 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена тормозных колодок (задние)</span>
+                        <span class="font-bold text-blue-800 text-lg">1 800 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Замена тормозных дисков (1 ось)</span>
+                        <span class="font-bold text-blue-800 text-lg">2 500 ₽</span>
+                    </div>
+                    <div class="price-row px-6 py-4 flex justify-between items-center">
+                        <span class="text-gray-700">Прокачка тормозов</span>
+                        <span class="font-bold text-blue-800 text-lg">1 000 ₽</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-6 text-center">
+                <p class="text-gray-700 mb-4">Окончательная стоимость определяется после диагностики. Возможны индивидуальные скидки при комплексном обслуживании.</p>
+                <a href="booking.html" class="inline-block bg-amber-500 text-white px-8 py-3 rounded-full font-semibold hover:bg-amber-600 transition">Записаться на диагностику</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-lucide="wrench" class="h-8 w-8 text-amber-500"></i>
+                        <span class="text-2xl font-bold">АВТОПРОФИ</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">Профессиональный автосервис с 2009 года.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-amber-500">Услуги</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition">Диагностика</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">ТО и замена масла</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Ремонт двигателя</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-amber-500">Контакты</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center"><i data-lucide="map-pin" class="h-4 w-4 mr-2 text-amber-500"></i> г. Москва, ул. Автомобильная, 15</li>
+                        <li class="flex items-center"><i data-lucide="phone" class="h-4 w-4 mr-2 text-amber-500"></i> +7 (495) 123-45-67</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4 text-amber-500">График</h3>
+                    <p class="text-gray-400">Пн-Сб: 8:00 - 20:00</p>
+                    <p class="text-gray-400">Вс: выходной</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
+                <p>&copy; 2024 Автосервис Профи. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
